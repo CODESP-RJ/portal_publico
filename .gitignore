@@ -1,6 +1,7 @@
 /venv
 .venv
 __pycache__
+data/cache/
 .streamlit/secrets.toml
 *.log
 web/DEV_despesa_consulta.py

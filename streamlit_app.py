@@ -16,9 +16,12 @@ from utils.config import (
     has_supabase_credentials,
     is_development_environment,
 )
+from utils.sigma_cache import iniciar_aquecimento
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
+
+iniciar_aquecimento()
 
 def handle_exception(exc_type, exc_value, exc_traceback):
     """Captura exceções não tratadas"""
