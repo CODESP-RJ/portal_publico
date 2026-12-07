@@ -217,8 +217,7 @@ CONFIGURACOES_MODULOS = {
             "DESC_MAT_SERV": 700,
             "UNID_MED": 50,
             "NF": 20,
-            "OBS": 250,
-            "COD_MAT_SERV": 12
+            "OBS": 250
         }
     },
     'modulo_receitas': {
